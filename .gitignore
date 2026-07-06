@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model checkpoints (large files — share via Zenodo/HuggingFace)
+logs/
+*.ckpt
+*.pt
+*.pth
+
+# Data (share via Zenodo)
+data/gpr_svalbard/
+data/gprmax_gt/
+
+# Pre-built combined CSV indices (generated from data/)
+data/csv_svalbard_gprmax_x_200.csv
+data/csv_svalbard_gprmax_x_200_long_time_window.csv
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

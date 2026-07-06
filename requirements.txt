@@ -1,0 +1,13 @@
+torch>=2.0
+torchvision>=0.15
+lightning>=2.0
+segmentation-models-pytorch>=0.3
+torchmetrics>=1.0
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+Pillow>=9.0
+scikit-image>=0.19
+geopy>=2.3
+scipy>=1.10
+opencv-python>=4.7
